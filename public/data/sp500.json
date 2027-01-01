@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T02:23:30Z",
+  "lastUpdated": "2027-01-01T02:34:58Z",
   "years": [
     {
       "year": 2021,
@@ -12038,6 +12038,22 @@
           "low": 7300.64,
           "close": 7331.44,
           "volume": 1974604000
+        }
+      ]
+    },
+    {
+      "year": 2027,
+      "yearOpen": null,
+      "yearClose": null,
+      "pctChange": null,
+      "bars": [
+        {
+          "date": "2026-12-31",
+          "open": 7314.37,
+          "high": 7322.6,
+          "low": 7217.92,
+          "close": 7265.61,
+          "volume": 2139651000
         }
       ]
     }
